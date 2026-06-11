@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cff\\Desktop\\Adventure\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\views\\people\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\views\\people\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\utilities\\filevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\utilities\\filevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\views\\people\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\views\\people\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\views\\people\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\views\\people\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\viewmodel\\account\\resistervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\viewmodel\\account\\resistervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\viewmodel\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\viewmodel\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\viewmodel\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\viewmodel\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\viewmodel\\creatvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\viewmodel\\creatvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\viewmodel\\detailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\viewmodel\\detailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\areas\\viewmodel\\getvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\areas\\viewmodel\\getvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\utilities\\size\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\utilities\\size\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|c:\\users\\cff\\desktop\\adventure\\adventure\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA757E8E-32C7-4D23-8772-8F45048B6105}|Adventure\\Adventure.csproj|solutionrelative:adventure\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\ViewModel\\Account\\ResisterVM.cs",
+              "RelativeDocumentMoniker": "Adventure\\ViewModel\\Account\\ResisterVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\ViewModel\\Account\\ResisterVM.cs",
+              "RelativeToolTip": "Adventure\\ViewModel\\Account\\ResisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:23:25.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\ViewModel\\Account\\LoginVM.cs",
+              "RelativeDocumentMoniker": "Adventure\\ViewModel\\Account\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\ViewModel\\Account\\LoginVM.cs",
+              "RelativeToolTip": "Adventure\\ViewModel\\Account\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:23:10.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Views\\People\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:54:36.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Views\\People\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:17:25.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileValidation.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Utilities\\FileValidation.cs",
+              "RelativeDocumentMoniker": "Adventure\\Utilities\\FileValidation.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Utilities\\FileValidation.cs",
+              "RelativeToolTip": "Adventure\\Utilities\\FileValidation.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:41:43.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Views\\People\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T06:53:35.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreatVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\CreatVM.cs",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\ViewModel\\CreatVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\CreatVM.cs",
+              "RelativeToolTip": "Adventure\\Areas\\ViewModel\\CreatVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:43:09.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PeopleController.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Controllers\\PeopleController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwD4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:42:03.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T06:29:19.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Views\\People\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\People\\Detail.cshtml",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Views\\People\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:03:36.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\DashBoard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Views\\DashBoard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\DashBoard\\Index.cshtml",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Views\\DashBoard\\Index.cshtml",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAFEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T06:31:42.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DetailVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\DetailVM.cs",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\ViewModel\\DetailVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\DetailVM.cs",
+              "RelativeToolTip": "Adventure\\Areas\\ViewModel\\DetailVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:43:32.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\GetVM.cs",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\ViewModel\\GetVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\GetVM.cs",
+              "RelativeToolTip": "Adventure\\Areas\\ViewModel\\GetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:44:05.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAYwMwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T06:51:47.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Utilities\\size\\FileSize.cs",
+              "RelativeDocumentMoniker": "Adventure\\Utilities\\size\\FileSize.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Utilities\\size\\FileSize.cs",
+              "RelativeToolTip": "Adventure\\Utilities\\size\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:40:54.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\UpdateVM.cs",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\ViewModel\\UpdateVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\ViewModel\\UpdateVM.cs",
+              "RelativeToolTip": "Adventure\\Areas\\ViewModel\\UpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:43:20.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DashBoardController.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Controllers\\DashBoardController.cs",
+              "RelativeDocumentMoniker": "Adventure\\Areas\\Admin\\Controllers\\DashBoardController.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Areas\\Admin\\Controllers\\DashBoardController.cs",
+              "RelativeToolTip": "Adventure\\Areas\\Admin\\Controllers\\DashBoardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:31:31.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Program.cs",
+              "RelativeDocumentMoniker": "Adventure\\Program.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\Program.cs",
+              "RelativeToolTip": "Adventure\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:13:35.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\appsettings.json",
+              "RelativeDocumentMoniker": "Adventure\\appsettings.json",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Adventure\\Adventure\\appsettings.json",
+              "RelativeToolTip": "Adventure\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T07:13:59.606Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
